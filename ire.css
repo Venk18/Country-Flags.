@@ -1,0 +1,16 @@
+.Container{
+    display: flex;
+    height: 100vh;
+}
+.column{
+    flex: 33%
+}
+.o{
+    background-color: #009A44;
+}
+.t{
+    background-color: #ffff;
+}
+.th{
+    background-color: #ff8200;
+}
